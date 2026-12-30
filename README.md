@@ -4,6 +4,15 @@ I’m a geo-environmental and geotechnical engineer. I use laboratory experiment
 
 [Engineering portfolio](https://github.com/halzoaby/Engineering-Portfolio-) · [Résumé](https://github.com/halzoaby/Engineering-Portfolio-/tree/main/resume) · [Publications and awards](https://github.com/halzoaby/Engineering-Portfolio-/tree/main/research)
 
+## Engineering examples with synthetic data
+
+| Project | What the example does |
+| --- | --- |
+| [PLAXIS 3D load preparation](https://github.com/halzoaby/Engineering-Portfolio-/tree/main/code/plaxis/) | Converts radial pressure into a force-preserving annular load schedule. |
+| [Settlement analysis](https://github.com/halzoaby/Engineering-Portfolio-/tree/main/code/settlement/) | Identifies the soil layers contributing most to immediate settlement. |
+| [PFAS transport](https://github.com/halzoaby/Engineering-Portfolio-/tree/main/code/pfas/) | Compares equilibrium and two-site flushing with a mass balance. |
+| [Parametric CAD](https://github.com/halzoaby/Engineering-Portfolio-/tree/main/code/cad/) | Generates an editable DXF of two tank foundations and their support zones. |
+
 ## Selected work
 
 - **[PFAS remediation](https://github.com/halzoaby/Engineering-Portfolio-/tree/main/projects)** — I led graduate research on a field demonstration comparing jet grouting and soil mixing for source isolation.
