@@ -8,7 +8,7 @@ I’m a geo-environmental and geotechnical engineer. I use laboratory experiment
 
 | Project | What the example does |
 | --- | --- |
-| [PLAXIS 3D load preparation](https://github.com/halzoaby/Engineering-Portfolio-/tree/main/code/plaxis/) | Converts radial pressure into a force-preserving annular load schedule. |
+| [PLAXIS 3D automation](https://github.com/halzoaby/Engineering-Portfolio-/tree/main/code/plaxis/) | Scripts model creation, staged analysis and settlement export. Tested offline only. |
 | [Settlement analysis](https://github.com/halzoaby/Engineering-Portfolio-/tree/main/code/settlement/) | Identifies the soil layers contributing most to immediate settlement. |
 | [PFAS transport](https://github.com/halzoaby/Engineering-Portfolio-/tree/main/code/pfas/) | Compares equilibrium and two-site flushing with a mass balance. |
 | [Parametric CAD](https://github.com/halzoaby/Engineering-Portfolio-/tree/main/code/cad/) | Generates an editable DXF of two tank foundations and their support zones. |
